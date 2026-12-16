@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 1.6.1,
   "files": [
     {
       "path": "letras/間宮貴子 (Takako Mamiya) - 哀しみは夜の向こう (Kanashimi wa Yoru no Muko).lrc",
@@ -23,6 +23,10 @@
     },
     {
   "path": "letras/緑黄色社会 (Ryoukushoku Shakai) - 幸せ (Shiawase).lrc",
+  "sync_by": "pgcr_gui"
+    },
+    {
+  "path": "letras/Official髭男dism - ホワイトノイズ (White Noise).lrc",
   "sync_by": "pgcr_gui"
     }
   ]
